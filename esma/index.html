@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESMA, École Supérieure de Management des Affaires à Lomé</title>
+  <meta name="description" content="École supérieure privée à Lomé, Attiégou. Brevet de Technicien, BTS, Licence et Master en gestion, banque, logistique, marketing et agro-business. Pré-inscription en ligne.">
+  <meta name="theme-color" content="#0d4690">
+  <meta property="og:title" content="ESMA, École Supérieure de Management des Affaires à Lomé">
+  <meta property="og:description" content="17 filières, du Brevet de Technicien au Master. Cours du jour, du soir, le samedi et à distance.">
+  <meta property="og:image" content="assets/img/facade.webp">
+  <link rel="icon" href="assets/img/logo-esma.webp" type="image/webp">
+  <link rel="preload" href="assets/img/etudiante-esma.webp" as="image" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    if (matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+      document.documentElement.classList.add("entree");
+      window.secoursEntree = setTimeout(function () { document.documentElement.classList.remove("entree"); }, 4000);
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <div class="contactbar">
+    <div class="wrap">
+      <a href="tel:+22822269669"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>+228 22 26 96 69</a>
+      <a href="mailto:esmaecole@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v13H3zM3 7l9 6.5L21 7"/></svg>esmaecole@gmail.com</a>
+      <p><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><path d="M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>Attiégou, derrière Togo 2000, Lomé</p>
+    </div>
+  </div>
+
+  <header class="tete">
+    <div class="wrap">
+      <a class="marque" href="#contenu" aria-label="ESMA, haut de page">
+        <img src="assets/img/logo-esma.webp" width="243" height="208" alt="">
+        <span><b>ESMA</b><span>École Supérieure de Management des Affaires</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul>
+          <li class="parent"><a href="#formations">Formations<svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="m1 1 4 4 4-4"/></svg></a>
+            <ul class="sous">
+              <li><a href="#formations" data-va="bt">Brevet de Technicien</a></li>
+              <li><a href="#formations" data-va="bts">BTS</a></li>
+              <li><a href="#formations" data-va="licence">Licence</a></li>
+              <li><a href="#formations" data-va="master">Master</a></li>
+            </ul>
+          </li>
+          <li><a href="#ecole">L’école</a></li>
+          <li><a href="#financement">Bourses</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-ambre btn-petit" href="#inscription">Se pré-inscrire</a>
+      <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 8h18"/><path d="M3 16h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero">
+      <div class="hero__haut">
+        <div class="hero__texte">
+          <h1>École supérieure de management des affaires à Lomé</h1>
+          <p>Gestion, banque, logistique, marketing, agro-business et métiers techniques. Vous étudiez en journée, ou le soir et le samedi si vous travaillez déjà.</p>
+          <div class="actions">
+            <a class="btn btn-ambre" href="#inscription">Se pré-inscrire</a>
+            <a class="btn btn-trait" href="#formations">Voir les 17 filières</a>
+          </div>
+        </div>
+        <div class="hero__photo">
+          <img src="assets/img/etudiante-esma.webp" width="1184" height="789" fetchpriority="high" alt="Étudiante de l’ESMA en uniforme, cravate brodée au nom de l’école, pendant une épreuve écrite">
+        </div>
+      </div>
+      <div class="faits">
+        <dl class="wrap">
+          <div><dt data-tbc="Le Grand Frère">Reconnue par l’État</dt><dd data-tbc="Le Grand Frère">Ministère de l’Enseignement supérieur</dd></div>
+          <div><dt>BT, BTS, Licence, Master</dt><dd>Quatre niveaux de diplôme</dd></div>
+          <div><dt data-tbc="Le Grand Frère">Jour, soir, samedi</dt><dd data-tbc="Le Grand Frère">Et cours à distance</dd></div>
+          <div><dt data-tbc="Ancien site ESMA">Attiégou, Lomé</dt><dd data-tbc="Ancien site ESMA">Derrière Togo 2000</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="formations wrap" id="formations">
+      <div class="intro">
+        <h2>17 filières, du Brevet de Technicien au Master</h2>
+        <p>Choisissez un niveau, puis une filière. La pré-inscription reprend votre choix.</p>
+      </div>
+      <div class="niveaux" role="tablist" aria-label="Niveau de diplôme">
+        <div class="niveaux__fond" aria-hidden="true"></div>
+        <button type="button" role="tab" id="t-bt" aria-controls="choix" aria-selected="false" tabindex="-1" data-niveau="bt"><b>BT</b><span>Brevet de Technicien</span></button>
+        <button type="button" role="tab" id="t-bts" aria-controls="choix" aria-selected="true" data-niveau="bts"><b>BTS</b><span>Bac + 2</span></button>
+        <button type="button" role="tab" id="t-licence" aria-controls="choix" aria-selected="false" tabindex="-1" data-niveau="licence"><b>Licence</b><span>Bac + 3</span></button>
+        <button type="button" role="tab" id="t-master" aria-controls="choix" aria-selected="false" tabindex="-1" data-niveau="master"><b>Master</b><span>Bac + 5</span></button>
+      </div>
+      <div class="choix" id="choix" role="tabpanel" aria-labelledby="t-bts">
+        <ul class="filieres" id="filieres">
+          <li><button type="button" aria-pressed="true"><span>Comptabilité, contrôle et audit</span></button></li>
+          <li><button type="button" aria-pressed="false"><span>Marketing et communication</span></button></li>
+          <li><button type="button" aria-pressed="false"><span>Gestion des ressources humaines</span></button></li>
+          <li><button type="button" aria-pressed="false"><span>Banque, finance et assurance</span></button></li>
+          <li><button type="button" aria-pressed="false"><span>Logistique, transport et transit</span></button></li>
+          <li><button type="button" aria-pressed="false"><span>Agro-business</span></button></li>
+        </ul>
+        <div class="fiche" id="fiche" aria-live="polite">
+          <div class="fiche__corps">
+            <p class="fiche__niveau">BTS, deux ans après le Bac</p>
+            <h3>Comptabilité, contrôle et audit</h3>
+            <p class="fiche__texte">Tenir les comptes d’une entreprise, suivre ses coûts et vérifier que ses chiffres sont justes.</p>
+            <h4>Métiers visés</h4>
+            <ul data-tbc="Proposition FlowKraft"><li>Comptable</li><li>Contrôleur de gestion</li><li>Auditeur</li></ul>
+          </div>
+          <a class="btn" href="#inscription">Choisir cette filière</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ecole" id="ecole">
+      <div class="facade wrap">
+        <div class="facade__scene">
+          <h2><span data-tbc="Le Grand Frère">Ouverte le 6 juillet 2012</span> <span>dans le quartier d’Attiégou</span></h2>
+          <div class="facade__photo"><img src="assets/img/facade.webp" width="1440" height="960" loading="lazy" alt="Le bâtiment de l’ESMA à Attiégou, avec son balcon arrondi, son enseigne et les étudiants devant l’entrée"></div>
+        </div>
+      </div>
+      <div class="vie wrap">
+        <div>
+          <h3 class="grand">Des cours pratiques, avec un stage en entreprise</h3>
+          <ul>
+            <li data-tbc="Le Grand Frère"><b>Stages et travaux dirigés</b>Les cours s’appuient sur des cas pratiques et des stages en entreprise.</li>
+            <li data-tbc="Le Grand Frère"><b>Salles informatiques et laboratoires</b>L’accès Internet haut débit est gratuit pour les étudiants.</li>
+            <li data-tbc="Le Grand Frère"><b>Université de Lomé et IFGI</b>L’école travaille en partenariat avec ces deux institutions.</li>
+          </ul>
+        </div>
+        <div class="vie__photo"><img src="assets/img/cours.webp" width="1280" height="854" loading="lazy" alt="Un enseignant échange avec des étudiants en veste noire dans une salle de l’ESMA"></div>
+      </div>
+    </section>
+
+    <section class="financement" id="financement">
+      <div class="financement__grille">
+        <div class="financement__texte">
+          <h2>Bourses et projets d’étudiants</h2>
+          <p class="somme" data-tbc="Le Grand Frère"><span id="somme">2 000 000</span></p>
+          <p><span class="devise">FCFA au maximum pour financer un projet</span></p>
+          <p>Vous avez une idée d’entreprise pendant vos études ? L’ESMA peut vous aider à la lancer.</p>
+          <p class="bourse" data-tbc="Le Grand Frère"><b>Des bourses mensuelles</b> existent aussi pour les étudiants. L’école vous explique les conditions au téléphone.</p>
+        </div>
+        <div class="financement__photo"><img src="assets/img/etudiants.webp" width="1280" height="854" loading="lazy" alt="Groupe d’étudiants de l’ESMA en uniforme devant l’école"></div>
+      </div>
+    </section>
+
+    <section class="inscription wrap" id="inscription">
+      <div class="inscription__grille">
+        <div>
+          <h2>Pré-inscription en ligne</h2>
+          <ol class="etapes">
+            <li><b>Vous remplissez le formulaire</b>Votre nom, votre numéro et la filière choisie suffisent.</li>
+            <li><b>L’école vous rappelle</b>Elle vous indique les frais, les pièces à fournir et les dates.</li>
+            <li><b>Vous déposez le dossier</b>À l’école, à Attiégou.</li>
+          </ol>
+        </div>
+        <div class="boite">
+          <form id="formulaire" novalidate>
+            <div class="champ"><label for="nom">Nom et prénom</label><input id="nom" name="nom" autocomplete="name" required aria-describedby="e-nom"><p class="erreur" id="e-nom"></p></div>
+            <div class="champ"><label for="tel">Téléphone ou WhatsApp</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-tel"><p class="erreur" id="e-tel"></p></div>
+            <div class="champ court"><label for="niveau">Niveau</label><select id="niveau" name="niveau"></select></div>
+            <div class="champ long"><label for="filiere">Filière</label><select id="filiere" name="filiere"></select></div>
+            <fieldset class="plein">
+              <legend>Rythme des cours</legend>
+              <div class="rythmes">
+                <label><input type="radio" name="rythme" value="Cours du jour" checked><span>Jour</span></label>
+                <label><input type="radio" name="rythme" value="Cours du soir"><span>Soir</span></label>
+                <label><input type="radio" name="rythme" value="Samedi"><span>Samedi</span></label>
+                <label><input type="radio" name="rythme" value="À distance"><span>À distance</span></label>
+              </div>
+            </fieldset>
+            <div class="plein"><button class="btn btn-ambre" type="submit">Envoyer ma pré-inscription</button></div>
+          </form>
+          <div class="recu" id="recu" tabindex="-1" hidden>
+            <h3>Voici ce que l’école recevra</h3>
+            <p>Sur le site final, cette demande arrive aussitôt à l’ESMA, avec le numéro à rappeler. Dans cette maquette, rien n’a été envoyé.</p>
+            <dl id="recap"></dl>
+            <button class="btn" type="button" id="modifier">Modifier ma demande</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied" id="contact">
+    <div class="wrap pied__haut">
+      <img class="pied__logo" src="assets/img/logo-esma.webp" width="243" height="208" loading="lazy" alt="Logo de l’ESMA">
+      <p class="pied__devise" data-tbc="Le Grand Frère">Le choix de l’obsession de la qualité</p>
+    </div>
+    <div class="wrap widgets">
+      <div>
+        <h2>ESMA</h2>
+        <p>École Supérieure de Management des Affaires. Établissement privé d’enseignement supérieur à Lomé, Togo.</p>
+      </div>
+      <nav aria-labelledby="w-formations">
+        <h2 id="w-formations">Formations</h2>
+        <ul>
+          <li><a href="#formations" data-va="bt">Brevet de Technicien</a></li>
+          <li><a href="#formations" data-va="bts">BTS</a></li>
+          <li><a href="#formations" data-va="licence">Licence</a></li>
+          <li><a href="#formations" data-va="master">Master</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="w-ecole">
+        <h2 id="w-ecole">L’école</h2>
+        <ul>
+          <li><a href="#ecole">Présentation</a></li>
+          <li><a href="#financement">Bourses et projets</a></li>
+          <li><a href="#inscription">Pré-inscription</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <p>Attiégou, derrière Togo 2000<br><span data-tbc="Ancien site ESMA">BP 157</span>, Lomé, Togo</p>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=ESMA+Atti%C3%A9gou+Togo+2000+Lom%C3%A9" target="_blank" rel="noopener">Ouvrir le plan</a></li>
+          <li><a href="tel:+22822269669">+228 22 26 96 69</a></li>
+          <li><a href="tel:+22822560490">+228 22 56 04 90</a></li>
+          <li><a href="tel:+22898918718">+228 98 91 87 18</a></li>
+          <li><a href="mailto:esmaecole@gmail.com">esmaecole@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><div class="wrap"><p>© 2026 ESMA. Tous droits réservés.</p><p>Photographies : ESMA et David Photo</p></div></div>
+  </footer>
+
+  <div class="revue" role="note">
+    <div class="wrap">
+      <p>Maquette préparée par FlowKraft Agency</p>
+      <button type="button" id="bouton-tbc" aria-pressed="false">Voir les points à confirmer</button>
+    </div>
+  </div>
+
+  <a class="haut" href="#contenu" aria-label="Revenir en haut de la page"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg></a>
+</body>
+</html>
